@@ -56,7 +56,8 @@ class zomato(models.Model):
 ~~~
 ## OUTPUT
 
-<img width="1917" height="1017" alt="Screenshot 2026-12-01 144645" src="https://github.com/user-attachments/assets/42312597-d96a-40c6-9bb0-771b055383dc" />
+<img width="1917" height="1016" alt="Screenshot 2026-12-01 144702" src="https://github.com/user-attachments/assets/bb719ac5-b311-4d5a-95a3-ad3235d3055e" />
+
 
 
 
